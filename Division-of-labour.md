@@ -2,4 +2,4 @@
 * Frontend: Daniel (Jana)
 * Backend: Thomas
 * Testing: Julian (Birte)
-* Documantation and prasentation: Birte & Jana
+* Documantation and presentation: Birte & Jana

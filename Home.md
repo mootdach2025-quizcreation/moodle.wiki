@@ -1,5 +1,5 @@
 Welcome to the moodle wiki!
 
-* [[Team]]
 * [[Documentation]]
+* [[Division of labour]]
 * [[Link collection]]

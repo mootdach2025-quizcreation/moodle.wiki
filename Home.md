@@ -1,4 +1,4 @@
 Welcome to the moodle wiki!
 
 
-[[Linksammlung]]
+[[Link collection]]

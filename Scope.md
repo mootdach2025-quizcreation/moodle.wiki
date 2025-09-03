@@ -19,6 +19,7 @@
 * Images/files in content.
 * Other quiz setup options.
 * Any attempt to get this integrated into Moodle core.
+* Use proper save functions for questions
 
 ## Code structure
 

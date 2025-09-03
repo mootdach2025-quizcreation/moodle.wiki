@@ -7,3 +7,6 @@ Project Links
 
 Other links
 * Dev CampPitches 2025: https://docs.google.com/spreadsheets/d/1OWq7D7BBzr1gCpsLtoKc5fKUnFJNl5ZRI11-5-tJSVw/edit?gid=0#gid=0
+
+Important Folders and Files for behat testing
+"..\moodle\public\question\type\multichoice\tests\behat\inline_edit.feature"

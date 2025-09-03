@@ -13,10 +13,10 @@
 
 
 Notes on the academy
-* Behat course:
-** https://moodle.academy/mod/book/view.php?id=4090&chapterid=4689#mod_book-chapter
-** The JRE is outdated for Seleniumgrid server
-** you need a jdk instead
+Behat course:
+* https://moodle.academy/mod/book/view.php?id=4090&chapterid=4689#mod_book-chapter
+*The JRE is outdated for Seleniumgrid server
+* you need a jdk instead
 -> moodle tracker entry?
 
 Important Folders and Files for behat testing

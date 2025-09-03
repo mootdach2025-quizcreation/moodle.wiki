@@ -20,7 +20,7 @@
 * Other quiz setup options.
 * Any attempt to get this integrated into Moodle core.
 * Use proper save functions for questions
-* validation if question edits
+* validation of question edits
 
 ## Code structure
 

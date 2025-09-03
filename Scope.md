@@ -10,13 +10,14 @@
 
 ## Out of scope - until later
 
+* Keyboard focus handling
+* HTML editor.
+* Images/files in content.
 * Other options for multi-choice questions.
 * Other question types.
 * Random questions.
 * Multi-page quizzes.
 * Quiz secitons.
-* HTML editor.
-* Images/files in content.
 * Other quiz setup options.
 * Any attempt to get this integrated into Moodle core.
 * Use proper save functions for questions

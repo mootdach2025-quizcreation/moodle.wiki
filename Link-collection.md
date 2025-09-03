@@ -1,9 +1,9 @@
 Project Links
 * Google Präsentation: https://docs.google.com/presentation/d/1_v19X9HDVRlggnd9IUIqPXIvrlPhRB5V8_SpDraFpqc/edit?usp=sharing
 * Moodle Acadademy Courses:
-* * Set up your Moodle Development Environment: https://moodle.academy/course/view.php?id=29
-* * JavaScript (ESM) for Moodle: https://moodle.academy/course/view.php?id=79
-* * Acceptance Testing with Behat: https://moodle.academy/course/view.php?id=158
+  * Set up your Moodle Development Environment: https://moodle.academy/course/view.php?id=29
+  * JavaScript (ESM) for Moodle: https://moodle.academy/course/view.php?id=79
+  * Acceptance Testing with Behat: https://moodle.academy/course/view.php?id=158
 
 Other links
 * Dev CampPitches 2025: https://docs.google.com/spreadsheets/d/1OWq7D7BBzr1gCpsLtoKc5fKUnFJNl5ZRI11-5-tJSVw/edit?gid=0#gid=0

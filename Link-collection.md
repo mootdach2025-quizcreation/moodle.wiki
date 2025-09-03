@@ -10,3 +10,6 @@ Other links
 
 Important Folders and Files for behat testing
 "..\moodle\public\question\type\multichoice\tests\behat\inline_edit.feature"
+
+Code we might copy
+* [mod/quiz/amd/src/edit_multiple_grades.js](https://github.com/moodle/moodle/blob/f747c15cbf1c1c963a9592a73b167b969ec33d75/public/mod/quiz/amd/src/edit_multiple_grades.js#L214)
